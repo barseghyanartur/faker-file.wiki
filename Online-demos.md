@@ -1,1 +1,2 @@
-- [faker-file-api.onrender.com](https://faker-file-api.onrender.com/docs/)
+- [faker-file-api.onrender.com](https://faker-file-api.onrender.com/docs/): REST API demo (swagger)
+- [faker-file-ui.vercel.app](https://faker-file-ui.vercel.app/): Simple ReactJS application connected to the REST API demo
