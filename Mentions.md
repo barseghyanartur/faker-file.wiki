@@ -1,0 +1,4 @@
+- https://planetpython.org/
+- https://pycoders.com/issues/582
+- https://reinout.vanrees.org/weblog/2023/05/26/4-testing-files-like-a-pro.html
+- https://realpython.com/podcasts/rpp/162/#t=2698
